@@ -94,9 +94,9 @@ I openly combine hands-on product architecture, database security, and debugging
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,astro,tailwind,vite,go,supabase,postgres,vercel,unity,cs,linux,git,github&theme=dark&perline=14" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,astro,tailwind,vite,go,supabase,postgres,vercel,unity,cs,linux,git,github&theme=light&perline=14" />
-    <img src="https://skillicons.dev/icons?i=ts,react,astro,tailwind,vite,go,supabase,postgres,vercel,unity,cs,linux,git,github&theme=dark&perline=14" alt="TypeScript, React, Astro, Tailwind CSS, Vite, Go, Supabase, PostgreSQL, Vercel, Unity, C#, Linux, Git, GitHub" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Castro%2Ctailwind%2Cvite%2Cgo%2Csupabase%2Cpostgres%2Cvercel%2Cunity%2Ccs%2Clinux%2Cgit%2Cgithub&amp;theme=dark&amp;perline=14" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Castro%2Ctailwind%2Cvite%2Cgo%2Csupabase%2Cpostgres%2Cvercel%2Cunity%2Ccs%2Clinux%2Cgit%2Cgithub&amp;theme=light&amp;perline=14" />
+    <img src="https://skillicons.dev/icons?i=ts,react,astro,tailwind,vite,go,supabase,postgres,vercel,unity,cs,linux,git,github&amp;theme=dark&amp;perline=14" alt="TypeScript, React, Astro, Tailwind CSS, Vite, Go, Supabase, PostgreSQL, Vercel, Unity, C#, Linux, Git, GitHub" />
   </picture>
 </p>
 
