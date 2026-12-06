@@ -43,6 +43,14 @@ I openly combine hands-on product architecture, database security, and debugging
   </picture>
 </a>
 
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jumpsipidy/Jumpsipidy/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jumpsipidy/Jumpsipidy/output/github-contribution-grid-snake.svg" />
+  <img alt="Jumpsipidy animated GitHub contribution graph snake" src="https://raw.githubusercontent.com/Jumpsipidy/Jumpsipidy/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
 ---
 
 ### Visual Showcase
@@ -51,7 +59,7 @@ I openly combine hands-on product architecture, database security, and debugging
   <tr>
     <td width="50%" valign="top">
       <a href="https://socialinesvalandos.dev">
-        <img src="https://jumpsipidy.online/images/projects/socialines-valandos-v3-home.png" alt="Socialinės Valandos v2.9.0 homepage" width="100%" />
+        <img src="https://jumpsipidy.online/images/projects/socialines-valandos-v3-home.webp" alt="Socialinės Valandos v2.9.0 homepage" width="100%" />
       </a>
       <br /><br />
       <strong><a href="https://socialinesvalandos.dev">Socialinės Valandos (v2.9.0)</a></strong><br />
@@ -71,7 +79,7 @@ I openly combine hands-on product architecture, database security, and debugging
   <tr>
     <td width="50%" valign="top">
       <a href="https://aidecisionmirrortool.vercel.app">
-        <img src="https://jumpsipidy.online/images/projects/ai-decision-mirror.png" alt="AI Decision Mirror prototype" width="100%" />
+        <img src="https://jumpsipidy.online/images/projects/ai-decision-mirror.webp" alt="AI Decision Mirror prototype" width="100%" />
       </a>
       <br /><br />
       <strong><a href="https://aidecisionmirrortool.vercel.app">AI Decision Mirror</a></strong><br />
@@ -146,7 +154,7 @@ Python         █░░░░░░░░░░░░░░░░░░░░�
 
 ---
 
-### Latest Notes from [jumpsipidy.online](https://jumpsipidy.online/en/journal/)
+### Latest Notes from [jumpsipidy.online](https://jumpsipidy.online/en/journal/) · [RSS](https://jumpsipidy.online/rss.xml)
 
 - `2026-12-06` — **[Starting fresh: why I cleared the old repo and rebuilt jumpsipidy.online](https://jumpsipidy.online/en/journal/starting-fresh-jumpsipidy-online/)**
 - `2026-12-06` — **[Working openly with AI-assisted engineering](https://jumpsipidy.online/en/journal/working-openly-with-ai-tools/)**
