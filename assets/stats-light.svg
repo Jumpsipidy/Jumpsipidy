@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 205" width="960" height="205" role="img" aria-label="Jumpsipidy live GitHub overview">
+  <rect width="960" height="205" rx="14" fill="#ffffff" stroke="#d4dce3"/>
+
+  <!-- Left panel: Live GitHub & Creator Telemetry -->
+  <g transform="translate(24, 22)">
+    <text x="0" y="14" fill="#516072" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">PROFILE TELEMETRY · LIVE FROM GITHUB API</text>
+
+    <g transform="translate(0, 30)">
+      <rect width="205" height="62" rx="9" fill="#f5f6f3" stroke="#d4dce3"/>
+      <text x="16" y="24" fill="#516072" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Public Repositories</text>
+      <text x="16" y="49" fill="#0f141a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="700">9</text>
+
+      <rect x="218" width="205" height="62" rx="9" fill="#f5f6f3" stroke="#d4dce3"/>
+      <text x="234" y="24" fill="#516072" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Flagship Production</text>
+      <text x="234" y="48" fill="#1748d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700">v2.9.0 Live</text>
+    </g>
+
+    <g transform="translate(0, 104)">
+      <rect width="205" height="62" rx="9" fill="#f5f6f3" stroke="#d4dce3"/>
+      <text x="16" y="24" fill="#516072" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Stars / Followers</text>
+      <text x="16" y="49" fill="#0f141a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">0 / 0</text>
+
+      <rect x="218" width="205" height="62" rx="9" fill="#f5f6f3" stroke="#d4dce3"/>
+      <text x="234" y="24" fill="#516072" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Workflow &amp; OS</text>
+      <text x="234" y="48" fill="#0f141a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600">Linux + Win · AI</text>
+    </g>
+  </g>
+
+  <!-- Vertical divider -->
+  <line x1="480" y1="22" x2="480" y2="183" stroke="#d4dce3"/>
+
+  <!-- Right panel: Public Code Breakdown -->
+  <g transform="translate(508, 22)">
+    <text x="0" y="14" fill="#516072" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">PUBLIC CODE BREAKDOWN · 2026-12-06</text>
+
+    <g transform="translate(0, 34)">
+      <clipPath id="bar-clip-light"><rect width="370" height="10" rx="5"/></clipPath>
+      <rect width="370" height="10" rx="5" fill="#dfe5ec"/>
+      <g clip-path="url(#bar-clip-light)">
+      <rect x="0" y="0" width="272" height="10" fill="#3178c6" />
+      <rect x="272" y="0" width="32" height="10" fill="#b07219" />
+      <rect x="304" y="0" width="20" height="10" fill="#336791" />
+      <rect x="324" y="0" width="15" height="10" fill="#00add8" />
+      <rect x="339" y="0" width="10" height="10" fill="#663399" />
+      <rect x="349" y="0" width="8" height="10" fill="#a97bff" />
+      </g>
+    </g>
+
+    <g transform="translate(0, 64)">
+      
+      <g transform="translate(0, 0)">
+        <rect width="10" height="10" rx="2" y="2" fill="#3178c6"/>
+        <text x="18" y="11" fill="#0f141a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">TypeScript</text>
+        <text x="172" y="11" text-anchor="end" fill="#516072" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">73.6%</text>
+      </g>
+      <g transform="translate(190, 0)">
+        <rect width="10" height="10" rx="2" y="2" fill="#b07219"/>
+        <text x="18" y="11" fill="#0f141a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Java</text>
+        <text x="172" y="11" text-anchor="end" fill="#516072" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">8.6%</text>
+      </g>
+      <g transform="translate(0, 28)">
+        <rect width="10" height="10" rx="2" y="2" fill="#336791"/>
+        <text x="18" y="11" fill="#0f141a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">PLpgSQL</text>
+        <text x="172" y="11" text-anchor="end" fill="#516072" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">5.5%</text>
+      </g>
+      <g transform="translate(190, 28)">
+        <rect width="10" height="10" rx="2" y="2" fill="#00add8"/>
+        <text x="18" y="11" fill="#0f141a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Go</text>
+        <text x="172" y="11" text-anchor="end" fill="#516072" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">4.0%</text>
+      </g>
+      <g transform="translate(0, 56)">
+        <rect width="10" height="10" rx="2" y="2" fill="#663399"/>
+        <text x="18" y="11" fill="#0f141a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">CSS</text>
+        <text x="172" y="11" text-anchor="end" fill="#516072" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">2.6%</text>
+      </g>
+      <g transform="translate(190, 56)">
+        <rect width="10" height="10" rx="2" y="2" fill="#a97bff"/>
+        <text x="18" y="11" fill="#0f141a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Kotlin</text>
+        <text x="172" y="11" text-anchor="end" fill="#516072" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">2.2%</text>
+      </g>
+    </g>
+  </g>
+</svg>

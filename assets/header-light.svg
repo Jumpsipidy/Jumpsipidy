@@ -1,34 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="Elijas Damarodas (Jumpsipidy) — jumpsipidy.online">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-label="Elijas Damarodas (Jumpsipidy) — jumpsipidy.online">
   <defs>
     <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0f141a" stroke-opacity="0.05" stroke-width="1"/>
     </pattern>
+    <linearGradient id="fade-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1748d8" stop-opacity="0.09"/>
+      <stop offset="55%" stop-color="#f5f6f3" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .dot { animation: pulse 2.4s ease-in-out infinite; }
+      .cursor { animation: blink 1.1s step-end infinite; }
+    </style>
   </defs>
-  <rect width="960" height="220" rx="14" fill="#f5f6f3"/>
-  <rect width="960" height="220" rx="14" fill="url(#grid-light)"/>
-  <rect x="0.5" y="0.5" width="959" height="219" rx="13.5" fill="none" stroke="#d4dce3"/>
 
-  <!-- Monogram -->
-  <g transform="translate(44, 52)">
-    <rect width="60" height="60" rx="13" fill="#0f141a"/>
-    <path d="M20.5 16.5H39.5V23.2H32V35.5C32 40.7 27.8 45 22.5 45H18.8V38.3H22.5C24.1 38.3 25.3 37.1 25.3 35.5V23.2H20.5V16.5Z" fill="#f5f6f3"/>
-    <rect x="37.5" y="37.5" width="7.5" height="7.5" rx="1.8" fill="#6392ff"/>
+  <rect width="960" height="250" rx="16" fill="#f5f6f3"/>
+  <rect width="960" height="250" rx="16" fill="url(#grid-light)"/>
+  <rect width="960" height="250" rx="16" fill="url(#fade-light)"/>
+  <rect x="0.5" y="0.5" width="959" height="249" rx="15.5" fill="none" stroke="#d4dce3"/>
+
+  <!-- Top terminal strip -->
+  <g transform="translate(44, 28)">
+    <rect width="268" height="28" rx="6" fill="#ffffff" stroke="#d4dce3"/>
+    <circle cx="14" cy="14" r="4" fill="#0d9b58" class="dot"/>
+    <text x="26" y="18" fill="#313c4a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">$ jumpsipidy --status online</text>
+    <rect x="234" y="8" width="7" height="12" rx="1" fill="#1748d8" class="cursor"/>
   </g>
 
-  <!-- Title & Subtitle -->
-  <text x="124" y="84" fill="#0f141a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.8">Elijas Damarodas</text>
-  <text x="124" y="112" fill="#1748d8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="600">@Jumpsipidy</text>
-
-  <text x="44" y="156" fill="#313c4a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16">Independent digital creator from Lithuania — web platforms, Go terminal tools &amp; AI-assisted software.</text>
-
-  <!-- Right-aligned domain badge -->
-  <g transform="translate(724, 54)">
-    <rect width="192" height="36" rx="8" fill="#ffffff" stroke="#d4dce3"/>
-    <text x="96" y="23" text-anchor="middle" fill="#0f141a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600">jumpsipidy.online</text>
+  <!-- Right domain pill -->
+  <g transform="translate(722, 28)">
+    <rect width="194" height="28" rx="6" fill="#e6edfc" stroke="#b9cef8"/>
+    <text x="97" y="18" text-anchor="middle" fill="#1748d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">jumpsipidy.online</text>
   </g>
 
-  <!-- Bottom rule & tags -->
-  <line x1="44" y1="180" x2="916" y2="180" stroke="#d4dce3"/>
-  <text x="44" y="202" fill="#516072" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">socialinesvalandos.dev  /  jumpsipidy-tools  /  AI Decision Mirror</text>
-  <text x="916" y="202" text-anchor="end" fill="#516072" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Jumpsipidy.business@gmail.com</text>
+  <!-- Monogram + Name -->
+  <g transform="translate(44, 78)">
+    <rect width="68" height="68" rx="15" fill="#0f141a"/>
+    <path d="M23 19H45V26.5H36.5V40.5C36.5 46.5 31.8 51 25.5 51H21.2V43.5H25.5C27.4 43.5 28.8 42.1 28.8 40.5V26.5H23V19Z" fill="#f5f6f3"/>
+    <rect x="42.5" y="42.5" width="8.5" height="8.5" rx="2" fill="#6392ff"/>
+  </g>
+
+  <text x="132" y="114" fill="#0f141a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1">Elijas Damarodas</text>
+  <text x="132" y="142" fill="#1748d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="600">@Jumpsipidy</text>
+  <text x="256" y="142" fill="#516072" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">·  Lithuania  ·  Web Platforms, Go TUIs &amp; AI-Assisted Engineering</text>
+
+  <!-- Feature chips -->
+  <g transform="translate(44, 168)">
+    <rect width="222" height="28" rx="6" fill="#ffffff" stroke="#d4dce3"/>
+    <text x="14" y="18" fill="#0f141a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">socialinesvalandos.dev v2.9</text>
+
+    <rect x="234" width="154" height="28" rx="6" fill="#ffffff" stroke="#d4dce3"/>
+    <text x="248" y="18" fill="#0f141a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">jumpsipidy-tools</text>
+
+    <rect x="400" width="174" height="28" rx="6" fill="#ffffff" stroke="#d4dce3"/>
+    <text x="414" y="18" fill="#0f141a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">AI Decision Mirror</text>
+
+    <rect x="586" width="196" height="28" rx="6" fill="#ffffff" stroke="#d4dce3"/>
+    <text x="600" y="18" fill="#313c4a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Built with Claude &amp; AI</text>
+  </g>
+
+  <line x1="44" y1="214" x2="916" y2="214" stroke="#d4dce3"/>
+  <text x="44" y="235" fill="#516072" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">EN / LT  ·  github.com/Jumpsipidy  ·  tiktok.com/@jumpsipidy  ·  youtube.com/@Jumpsipidy</text>
+  <text x="916" y="235" text-anchor="end" fill="#516072" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Jumpsipidy.business@gmail.com</text>
 </svg>

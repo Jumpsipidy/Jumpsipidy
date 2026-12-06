@@ -27,10 +27,10 @@ jobs:
 
       - name: Commit changes if updated
         run: |
-          if [ -n "$(git status --porcelain README.md)" ]; then
+          if [ -n "$(git status --porcelain README.md assets/stats-dark.svg assets/stats-light.svg)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md
-            git commit -m "chore: refresh public language breakdown"
+            git add README.md assets/stats-dark.svg assets/stats-light.svg
+            git commit -m "chore: refresh telemetry SVGs, language breakdown, and recent activity"
             git push
           fi

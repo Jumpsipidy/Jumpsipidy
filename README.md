@@ -6,48 +6,130 @@
   </picture>
 </a>
 
-### Hey — I'm Elijas Damarodas (`Jumpsipidy`)
+<br />
 
-Independent digital creator from **Lithuania** building web platforms, cross-platform terminal utilities, and software experiments.  
-I openly use AI assistance (including **Claude**) across my projects while focusing on real architecture, security, and shipping things that work.
+<p align="center">
+  <a href="https://jumpsipidy.online"><img src="https://img.shields.io/badge/Website-jumpsipidy.online-1748d8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://socialinesvalandos.dev"><img src="https://img.shields.io/badge/Flagship-socialinesvalandos.dev-0f141a?style=for-the-badge&logo=vercel&logoColor=white" alt="Socialinės Valandos" /></a>
+  <a href="https://tiktok.com/@jumpsipidy"><img src="https://img.shields.io/badge/TikTok-@jumpsipidy-010101?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://www.youtube.com/@Jumpsipidy"><img src="https://img.shields.io/badge/YouTube-@Jumpsipidy-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://twitch.tv/jumpsipidy"><img src="https://img.shields.io/badge/Twitch-jumpsipidy-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
+  <a href="mailto:Jumpsipidy.business@gmail.com"><img src="https://img.shields.io/badge/Email-Business-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Business Email" /></a>
+</p>
 
-- **Website:** [jumpsipidy.online](https://jumpsipidy.online) (Lithuanian & English)
-- **Flagship app:** [socialinesvalandos.dev](https://socialinesvalandos.dev) (`v2.9.0`)
-- **What I'm doing now:** [jumpsipidy.online/en/now](https://jumpsipidy.online/en/now/)
+---
+
+### About Me
+
+I'm **Elijas Damarodas** (`Jumpsipidy`), an independent digital creator from **Lithuania** building practical web platforms, cross-platform Go terminal tools, and interactive prototypes.  
+I openly combine hands-on product architecture, database security, and debugging with **AI-assisted engineering** (including **Claude** across my builds such as *AI Decision Mirror*).
+
+- **Personal Hub (EN / LT):** [jumpsipidy.online](https://jumpsipidy.online)
+- **What I'm working on now:** [jumpsipidy.online/en/now](https://jumpsipidy.online/en/now/)
 - **Tools & AI workflow:** [jumpsipidy.online/en/uses](https://jumpsipidy.online/en/uses/)
-- **Business email:** [Jumpsipidy.business@gmail.com](mailto:Jumpsipidy.business@gmail.com)
+- **Contact:** [Jumpsipidy.business@gmail.com](mailto:Jumpsipidy.business@gmail.com)
 
 ---
 
-### Things I build with
+### Live Telemetry & Public Code
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity_6-111111?style=flat-square&logo=unity&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Claude](https://img.shields.io/badge/Claude_AI-18181B?style=flat-square&logo=anthropic&logoColor=white)
+<a href="https://jumpsipidy.online/en/projects/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="Jumpsipidy live GitHub telemetry and public language breakdown" src="./assets/stats-dark.svg" width="100%" />
+  </picture>
+</a>
 
 ---
 
-### Selected Projects
+### Visual Showcase
 
-| Project | Description | Live / Case Study | Activity |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://socialinesvalandos.dev">
+        <img src="https://jumpsipidy.online/images/projects/socialines-valandos-v3-home.png" alt="Socialinės Valandos v2.9.0 homepage" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://socialinesvalandos.dev">Socialinės Valandos (v2.9.0)</a></strong><br />
+      School volunteer-hours platform for Lithuania — interactive map, 30-second rotating QR check-ins, organization dashboard &amp; HMAC-SHA256 PDF verification.<br />
+      <a href="https://socialinesvalandos.dev">Live App</a> · <a href="https://jumpsipidy.online/en/projects/socialines-valandos/">3-Stage Evolution Case Study</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Jumpsipidy/jumpsipidy-tools">
+        <img src="https://raw.githubusercontent.com/Jumpsipidy/jumpsipidy-tools/main/docs/apps.gif" alt="jumpsipidy tools animated TUI" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://github.com/Jumpsipidy/jumpsipidy-tools">jumpsipidy tools</a></strong><br />
+      One-command animated Go + Bubbletea TUI to install 240 apps &amp; apply tweaks on Windows and Linux with automatic package-manager fallbacks.<br />
+      <a href="https://github.com/Jumpsipidy/jumpsipidy-tools">Source Code</a> · <a href="https://jumpsipidy.online/en/projects/jumpsipidy-tools/">Case Study</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://aidecisionmirrortool.vercel.app">
+        <img src="https://jumpsipidy.online/images/projects/ai-decision-mirror.png" alt="AI Decision Mirror prototype" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://aidecisionmirrortool.vercel.app">AI Decision Mirror</a></strong><br />
+      Interactive decision reflection prototype comparing AI, human, and future perspectives — built with Claude &amp; Vercel AI SDK.<br />
+      <a href="https://aidecisionmirrortool.vercel.app">Try Prototype</a> · <a href="https://github.com/Jumpsipidy/future-echoes">Repository</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://socialinesvalandos.dev/tasks">
+        <img src="https://jumpsipidy.online/images/projects/socialines-valandos-v3-tasks-real.webp" alt="Socialinės Valandos activity map" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://jumpsipidy.online/en/experiments/">More Builds &amp; Experiments</a></strong><br />
+      Including <strong>Oversight: The Watch Tower</strong> (private Unity 6 URP PSX horror prototype), <strong>Animation Thingy</strong>, and ongoing experiments.<br />
+      <a href="https://jumpsipidy.online/en/experiments/">Explore Experiments</a> · <a href="https://jumpsipidy.online/en/journal/">Read Journal</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Tech Stack & Tools
+
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,react,astro,tailwind,vite,go,supabase,postgres,vercel,unity,cs,linux,git,github&theme=dark&perline=14" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,react,astro,tailwind,vite,go,supabase,postgres,vercel,unity,cs,linux,git,github&theme=light&perline=14" />
+    <img src="https://skillicons.dev/icons?i=ts,react,astro,tailwind,vite,go,supabase,postgres,vercel,unity,cs,linux,git,github&theme=dark&perline=14" alt="TypeScript, React, Astro, Tailwind CSS, Vite, Go, Supabase, PostgreSQL, Vercel, Unity, C#, Linux, Git, GitHub" />
+  </picture>
+</p>
+
+![TanStack Start](https://img.shields.io/badge/TanStack_Start-0f141a?style=flat-square&logo=react&logoColor=61dafb)
+![Bubbletea TUI](https://img.shields.io/badge/Bubbletea_TUI-00ADD8?style=flat-square&logo=go&logoColor=white)
+![PostgreSQL RLS](https://img.shields.io/badge/PostgreSQL_RLS-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Claude AI](https://img.shields.io/badge/Claude_AI-18181B?style=flat-square&logo=anthropic&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet_Maps-199900?style=flat-square&logo=leaflet&logoColor=white)
+
+---
+
+### Open-Source Repositories
+
+| Repository | What it does | Stars | Last Commit |
 | --- | --- | --- | --- |
-| **[Socialinės Valandos](https://socialinesvalandos.dev)** | Lithuanian school volunteer-hours platform with map, 30s rotating QR check-ins & HMAC-SHA256 PDF verification (`v2.9.0`) | [socialinesvalandos.dev](https://socialinesvalandos.dev) · [Case study](https://jumpsipidy.online/en/projects/socialines-valandos/) | ![Live](https://img.shields.io/badge/status-v2.9.0_live-1748d8?style=flat-square) |
-| **[jumpsipidy-tools](https://github.com/Jumpsipidy/jumpsipidy-tools)** | One-command Go + Bubbletea TUI to install 240 apps & tweaks on Windows and Linux with auto fallbacks | [Case study](https://jumpsipidy.online/en/projects/jumpsipidy-tools/) | ![Stars](https://img.shields.io/github/stars/Jumpsipidy/jumpsipidy-tools?style=flat-square&color=1748d8) ![Last commit](https://img.shields.io/github/last-commit/Jumpsipidy/jumpsipidy-tools?style=flat-square) |
-| **[AI Decision Mirror](https://github.com/Jumpsipidy/future-echoes)** | Interactive prototype comparing AI, human & future perspectives on a decision (built with Claude) | [Live prototype](https://aidecisionmirrortool.vercel.app) | ![Last commit](https://img.shields.io/github/last-commit/Jumpsipidy/future-echoes?style=flat-square) |
-| **[jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)** | Bilingual (LT/EN) personal website built with Astro, TypeScript, and structured Schema.org SEO | [jumpsipidy.online](https://jumpsipidy.online) | ![Last commit](https://img.shields.io/github/last-commit/Jumpsipidy/Jumpsipidy.online?style=flat-square) |
-| **Oversight: The Watch Tower** | In-progress PSX-style horror game prototype in Unity 6 (URP, C#) | [Experiments](https://jumpsipidy.online/en/experiments/) | ![Status](https://img.shields.io/badge/repo-private_WIP-323c49?style=flat-square) |
+| **[jumpsipidy-tools](https://github.com/Jumpsipidy/jumpsipidy-tools)** | Cross-platform Go TUI installer & tweaker for Windows & Linux | ![Stars](https://img.shields.io/github/stars/Jumpsipidy/jumpsipidy-tools?style=flat-square&color=1748d8) | ![Commit](https://img.shields.io/github/last-commit/Jumpsipidy/jumpsipidy-tools?style=flat-square) |
+| **[Jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)** | Bilingual Astro personal website, case studies & SEO/GEO engine | ![Stars](https://img.shields.io/github/stars/Jumpsipidy/Jumpsipidy.online?style=flat-square&color=1748d8) | ![Commit](https://img.shields.io/github/last-commit/Jumpsipidy/Jumpsipidy.online?style=flat-square) |
+| **[future-echoes](https://github.com/Jumpsipidy/future-echoes)** | AI Decision Mirror — 3-lens reflection web prototype | ![Stars](https://img.shields.io/github/stars/Jumpsipidy/future-echoes?style=flat-square&color=1748d8) | ![Commit](https://img.shields.io/github/last-commit/Jumpsipidy/future-echoes?style=flat-square) |
+| **[animation-thingy](https://github.com/Jumpsipidy/animation-thingy)** | TypeScript browser motion & animation sandbox | ![Stars](https://img.shields.io/github/stars/Jumpsipidy/animation-thingy?style=flat-square&color=1748d8) | ![Commit](https://img.shields.io/github/last-commit/Jumpsipidy/animation-thingy?style=flat-square) |
 
 ---
 
-### Public Repository Languages
+### Recent Public Activity
+
+<!-- RECENT_ACTIVITY:START -->
+- `2026-05-03` — closed PR in **[Jumpsipidy/Jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)**
+- `2026-04-26` — closed PR in **[Jumpsipidy/Jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)**
+- `2026-11-18` — Pushed updates to **[Jumpsipidy/remix-of-social-hours-hub-c71baef8](https://github.com/Jumpsipidy/remix-of-social-hours-hub-c71baef8)**
+- `2026-11-17` — Pushed updates to **[Jumpsipidy/remix-of-social-hours-hub-c71baef8](https://github.com/Jumpsipidy/remix-of-social-hours-hub-c71baef8)**
+- `2026-11-14` — Pushed updates to **[Jumpsipidy/remix-of-social-hours-hub-c71baef8](https://github.com/Jumpsipidy/remix-of-social-hours-hub-c71baef8)**
+<!-- RECENT_ACTIVITY:END -->
+
+### Language Distribution (Public Repos)
 
 <!-- LANG_STATS:START -->
 ```text
@@ -64,15 +146,9 @@ Kotlin         █░░░░░░░░░░░░░░░░░░░░�
 
 ### Latest Notes from [jumpsipidy.online](https://jumpsipidy.online/en/journal/)
 
-- **2026-12-06** — [Starting fresh: why I cleared the old repo and rebuilt jumpsipidy.online](https://jumpsipidy.online/en/journal/starting-fresh-jumpsipidy-online/)
-- **2026-12-06** — [Working openly with AI-assisted engineering](https://jumpsipidy.online/en/journal/working-openly-with-ai-tools/)
+- `2026-12-06` — **[Starting fresh: why I cleared the old repo and rebuilt jumpsipidy.online](https://jumpsipidy.online/en/journal/starting-fresh-jumpsipidy-online/)**
+- `2026-12-06` — **[Working openly with AI-assisted engineering](https://jumpsipidy.online/en/journal/working-openly-with-ai-tools/)**
 
----
-
-### Where to find me
-
-[![Website](https://img.shields.io/badge/jumpsipidy.online-1748d8?style=flat-square&logo=googlechrome&logoColor=white)](https://jumpsipidy.online)
-[![Socialinės Valandos](https://img.shields.io/badge/socialinesvalandos.dev-0f141a?style=flat-square)](https://socialinesvalandos.dev)
-[![Email](https://img.shields.io/badge/Jumpsipidy.business@gmail.com-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:Jumpsipidy.business@gmail.com)
-
-<sub><!-- UPDATED:START -->Last refreshed automatically on 2026-12-06 via GitHub Actions<!-- UPDATED:END --></sub>
+<p align="center">
+  <sub><!-- UPDATED:START -->Auto-refreshed daily via GitHub Actions · Last sync: 2026-12-06<!-- UPDATED:END --></sub>
+</p>
