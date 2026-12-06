@@ -14,6 +14,7 @@
   <a href="https://tiktok.com/@jumpsipidy"><img src="https://img.shields.io/badge/TikTok-@jumpsipidy-010101?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
   <a href="https://www.youtube.com/@Jumpsipidy"><img src="https://img.shields.io/badge/YouTube-@Jumpsipidy-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://twitch.tv/jumpsipidy"><img src="https://img.shields.io/badge/Twitch-jumpsipidy-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
+  <a href="https://steamcommunity.com/id/Jumpsipidy"><img src="https://img.shields.io/badge/Steam-Jumpsipidy-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
   <a href="mailto:Jumpsipidy.business@gmail.com"><img src="https://img.shields.io/badge/Email-Business-18181B?style=for-the-badge&logo=gmail&logoColor=white" alt="Business Email" /></a>
 </p>
 
@@ -27,6 +28,7 @@ I openly combine hands-on product architecture, database security, and debugging
 - **Personal Hub (EN / LT):** [jumpsipidy.online](https://jumpsipidy.online)
 - **What I'm working on now:** [jumpsipidy.online/en/now](https://jumpsipidy.online/en/now/)
 - **Tools & AI workflow:** [jumpsipidy.online/en/uses](https://jumpsipidy.online/en/uses/)
+- **Off the keyboard:** PC gaming on [Steam](https://steamcommunity.com/id/Jumpsipidy) & romance anime
 - **Contact:** [Jumpsipidy.business@gmail.com](mailto:Jumpsipidy.business@gmail.com)
 
 ---
@@ -53,7 +55,7 @@ I openly combine hands-on product architecture, database security, and debugging
       </a>
       <br /><br />
       <strong><a href="https://socialinesvalandos.dev">Socialinės Valandos (v2.9.0)</a></strong><br />
-      School volunteer-hours platform for Lithuania — interactive map, 30-second rotating QR check-ins, organization dashboard &amp; HMAC-SHA256 PDF verification.<br />
+      School volunteer-hours platform for Lithuania — interactive map, 30-second rotating QR check-ins, organization dashboard &amp; HMAC-SHA256 PDF verification. <em>(Production repo kept private for student security.)</em><br />
       <a href="https://socialinesvalandos.dev">Live App</a> · <a href="https://jumpsipidy.online/en/projects/socialines-valandos/">3-Stage Evolution Case Study</a>
     </td>
     <td width="50%" valign="top">
@@ -133,12 +135,12 @@ I openly combine hands-on product architecture, database security, and debugging
 
 <!-- LANG_STATS:START -->
 ```text
-TypeScript     ███████████████████░░░░░░░    73.6 %
-Java           ██░░░░░░░░░░░░░░░░░░░░░░░░     8.6 %
-PLpgSQL        █░░░░░░░░░░░░░░░░░░░░░░░░░     5.5 %
-Go             █░░░░░░░░░░░░░░░░░░░░░░░░░     4.0 %
-CSS            █░░░░░░░░░░░░░░░░░░░░░░░░░     2.6 %
-Kotlin         █░░░░░░░░░░░░░░░░░░░░░░░░░     2.2 %
+TypeScript     ███████████████░░░░░░░░░░░    58.7 %
+Go             ██████░░░░░░░░░░░░░░░░░░░░    23.5 %
+Astro          ███░░░░░░░░░░░░░░░░░░░░░░░    11.0 %
+CSS            █░░░░░░░░░░░░░░░░░░░░░░░░░     4.8 %
+JavaScript     █░░░░░░░░░░░░░░░░░░░░░░░░░     0.6 %
+Python         █░░░░░░░░░░░░░░░░░░░░░░░░░     0.5 %
 ```
 <!-- LANG_STATS:END -->
 

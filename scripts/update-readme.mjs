@@ -101,8 +101,8 @@ function buildStatsSvg(theme, metrics, topLangs, updatedDate) {
 
     <g transform="translate(0, 104)">
       <rect width="205" height="62" rx="9" fill="${panel}" stroke="${border}"/>
-      <text x="16" y="24" fill="${muted}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Stars / Followers</text>
-      <text x="16" y="49" fill="${ink}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">${metrics.totalStars} / ${metrics.followers}</text>
+      <text x="16" y="24" fill="${muted}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Languages Tracked</text>
+      <text x="16" y="49" fill="${ink}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700">${topLangs.length} stack langs</text>
 
       <rect x="218" width="205" height="62" rx="9" fill="${panel}" stroke="${border}"/>
       <text x="234" y="24" fill="${muted}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Workflow &amp; OS</text>
