@@ -134,10 +134,9 @@ function buildStatsSvg(theme, metrics, topLangs, updatedDate) {
 }
 
 async function main() {
-  const [user, repos, events] = await Promise.all([
+  const [user, repos] = await Promise.all([
     ghJson(`https://api.github.com/users/${USER}`),
     ghJson(`https://api.github.com/users/${USER}/repos?type=owner&per_page=100`),
-    ghJson(`https://api.github.com/users/${USER}/events/public?per_page=30`),
   ]);
 
   const ownPublic = repos.filter((r) => !r.private && !r.fork && r.name.toLowerCase() !== USER.toLowerCase());
@@ -176,31 +175,54 @@ async function main() {
 
   const langBlock = ['<!-- LANG_STATS:START -->', '```text', ...lines, '```', '<!-- LANG_STATS:END -->'].join('\n');
 
-  // Build concise recent public activity bullets
-  const seenRepos = new Set();
-  const activityLines = [];
-  for (const ev of events) {
-    if (activityLines.length >= 5) break;
-    const repoName = ev.repo?.name;
-    if (!repoName || repoName.toLowerCase() === `${USER.toLowerCase()}/${USER.toLowerCase()}`) continue;
-    const date = (ev.created_at || '').slice(0, 10);
-    let action = '';
-    if (ev.type === 'PushEvent') {
-      const msg = ev.payload?.commits?.[0]?.message?.split('\n')[0];
-      action = msg ? `Pushed to **[${repoName}](https://github.com/${repoName})** — ${msg}` : `Pushed updates to **[${repoName}](https://github.com/${repoName})**`;
-    } else if (ev.type === 'CreateEvent') {
-      action = `Created ${ev.payload?.ref_type || 'branch'} in **[${repoName}](https://github.com/${repoName})**`;
-    } else if (ev.type === 'ReleaseEvent') {
-      action = `Published release in **[${repoName}](https://github.com/${repoName})**`;
-    } else if (ev.type === 'PullRequestEvent' && ev.payload?.action) {
-      action = `${ev.payload.action} PR in **[${repoName}](https://github.com/${repoName})**`;
-    } else {
-      continue;
+  // Build concise recent public activity bullets strictly from currently public repos
+  const activePublicRepos = [...ownPublic]
+    .sort((a, b) => (b.pushed_at || '').localeCompare(a.pushed_at || ''))
+    .slice(0, 6);
+
+  const commitEntries = [];
+  for (const repo of activePublicRepos) {
+    try {
+      const commits = await ghJson(`https://api.github.com/repos/${repo.full_name}/commits?per_page=2`);
+      if (!Array.isArray(commits)) continue;
+      for (const item of commits) {
+        const iso = item.commit?.committer?.date || item.commit?.author?.date || '';
+        const rawMsg = (item.commit?.message || '').split('\n')[0].trim();
+        if (!iso || !rawMsg) continue;
+        const sanitized = rawMsg.replace(/[\r\n`]/g, '');
+        const cleanMsg =
+          sanitized.length > 84
+            ? `${sanitized.slice(0, 84).replace(/\s+\S*$/, '')}…`
+            : sanitized;
+        const sha = (item.sha || '').slice(0, 7);
+        const url = item.html_url || `https://github.com/${repo.full_name}`;
+        commitEntries.push({
+          iso,
+          date: iso.slice(0, 10),
+          repoName: repo.full_name,
+          sha,
+          url,
+          msg: cleanMsg,
+        });
+      }
+    } catch {
+      // Skip empty or inaccessible repos gracefully
     }
-    const key = `${date}:${repoName}:${ev.type}`;
-    if (seenRepos.has(key)) continue;
-    seenRepos.add(key);
-    activityLines.push(`- \`${date}\` — ${action}`);
+  }
+
+  commitEntries.sort((a, b) => b.iso.localeCompare(a.iso));
+
+  const seenPerRepo = new Map();
+  const activityLines = [];
+  for (const entry of commitEntries) {
+    if (activityLines.length >= 5) break;
+    const count = seenPerRepo.get(entry.repoName) || 0;
+    if (count >= 2) continue;
+    seenPerRepo.set(entry.repoName, count + 1);
+    const shaLink = entry.sha ? ` ([\`${entry.sha}\`](${entry.url}))` : '';
+    activityLines.push(
+      `- \`${entry.date}\` — **[${entry.repoName}](https://github.com/${entry.repoName})** — ${entry.msg}${shaLink}`
+    );
   }
 
   const activityBlock = [

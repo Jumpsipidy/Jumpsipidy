@@ -132,20 +132,20 @@ I openly combine hands-on product architecture, database security, and debugging
 ### Recent Public Activity
 
 <!-- RECENT_ACTIVITY:START -->
-- `2026-05-03` — closed PR in **[Jumpsipidy/Jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)**
-- `2026-04-26` — closed PR in **[Jumpsipidy/Jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)**
-- `2026-11-18` — Pushed updates to **[Jumpsipidy/remix-of-social-hours-hub-c71baef8](https://github.com/Jumpsipidy/remix-of-social-hours-hub-c71baef8)**
-- `2026-11-17` — Pushed updates to **[Jumpsipidy/remix-of-social-hours-hub-c71baef8](https://github.com/Jumpsipidy/remix-of-social-hours-hub-c71baef8)**
-- `2026-11-14` — Pushed updates to **[Jumpsipidy/remix-of-social-hours-hub-c71baef8](https://github.com/Jumpsipidy/remix-of-social-hours-hub-c71baef8)**
+- `2026-12-06` — **[Jumpsipidy/Jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)** — fix: mobile header clipping, Cmd+K copy/shortcut/ARIA bugs, semantic RSS HTML, 404… ([`e9e6e66`](https://github.com/Jumpsipidy/Jumpsipidy.online/commit/e9e6e6613d4b3506f4081739128752cce56a10fc))
+- `2026-12-06` — **[Jumpsipidy/Jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)** — fix(seo): differentiate EN and LT project detail page titles ([`59a25b7`](https://github.com/Jumpsipidy/Jumpsipidy.online/commit/59a25b7e9ff8c7906ba05589093b300965c04e18))
+- `2026-12-06` — **[Jumpsipidy/jumpsipidy-tools](https://github.com/Jumpsipidy/jumpsipidy-tools)** — docs: add jumpsipidy.online case study badge and backlinks ([`abfec26`](https://github.com/Jumpsipidy/jumpsipidy-tools/commit/abfec261ccbb392d5b9649cd4c31b100d466dc47))
+- `2026-12-06` — **[Jumpsipidy/future-echoes](https://github.com/Jumpsipidy/future-echoes)** — docs: add README with screenshot, stack overview, and jumpsipidy.online links ([`286b22c`](https://github.com/Jumpsipidy/future-echoes/commit/286b22c3b5bcc8b0b09293b45fec9efec241d759))
+- `2026-11-19` — **[Jumpsipidy/jumpsipidy-tools](https://github.com/Jumpsipidy/jumpsipidy-tools)** — v1.0.1: disk cleanup, driver checks, 240 apps, more tweaks and experimental ([`6b90105`](https://github.com/Jumpsipidy/jumpsipidy-tools/commit/6b90105717d768ee73c0619a043f3f188d8b977c))
 <!-- RECENT_ACTIVITY:END -->
 
 ### Language Distribution (Public Repos)
 
 <!-- LANG_STATS:START -->
 ```text
-TypeScript     ███████████████░░░░░░░░░░░    58.7 %
-Go             ██████░░░░░░░░░░░░░░░░░░░░    23.5 %
-Astro          ███░░░░░░░░░░░░░░░░░░░░░░░    11.0 %
+TypeScript     ███████████████░░░░░░░░░░░    57.9 %
+Go             ██████░░░░░░░░░░░░░░░░░░░░    21.9 %
+Astro          ████░░░░░░░░░░░░░░░░░░░░░░    13.6 %
 CSS            █░░░░░░░░░░░░░░░░░░░░░░░░░     4.8 %
 JavaScript     █░░░░░░░░░░░░░░░░░░░░░░░░░     0.6 %
 Python         █░░░░░░░░░░░░░░░░░░░░░░░░░     0.5 %
