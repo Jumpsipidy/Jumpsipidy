@@ -143,11 +143,11 @@ I openly combine hands-on product architecture, database security, and debugging
 
 <!-- LANG_STATS:START -->
 ```text
-TypeScript     ███████████████░░░░░░░░░░░    57.9 %
-Go             ██████░░░░░░░░░░░░░░░░░░░░    21.9 %
-Astro          ████░░░░░░░░░░░░░░░░░░░░░░    13.6 %
-CSS            █░░░░░░░░░░░░░░░░░░░░░░░░░     4.8 %
-JavaScript     █░░░░░░░░░░░░░░░░░░░░░░░░░     0.6 %
+TypeScript     ███████████████░░░░░░░░░░░    56.3 %
+Go             █████░░░░░░░░░░░░░░░░░░░░░    21.1 %
+Astro          ████░░░░░░░░░░░░░░░░░░░░░░    16.2 %
+CSS            █░░░░░░░░░░░░░░░░░░░░░░░░░     4.6 %
+JavaScript     █░░░░░░░░░░░░░░░░░░░░░░░░░     0.5 %
 Python         █░░░░░░░░░░░░░░░░░░░░░░░░░     0.5 %
 ```
 <!-- LANG_STATS:END -->
@@ -160,5 +160,5 @@ Python         █░░░░░░░░░░░░░░░░░░░░�
 - `2026-12-06` — **[Working openly with AI-assisted engineering](https://jumpsipidy.online/en/journal/working-openly-with-ai-tools/)**
 
 <p align="center">
-  <sub><!-- UPDATED:START -->Auto-refreshed daily via GitHub Actions · Last sync: 2026-12-06<!-- UPDATED:END --></sub>
+  <sub><!-- UPDATED:START -->Auto-refreshed daily via GitHub Actions · Last sync: 2026-12-07<!-- UPDATED:END --></sub>
 </p>
