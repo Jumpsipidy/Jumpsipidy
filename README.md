@@ -132,8 +132,8 @@ I openly combine hands-on product architecture, database security, and debugging
 ### Recent Public Activity
 
 <!-- RECENT_ACTIVITY:START -->
-- `2026-12-06` — **[Jumpsipidy/Jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)** — fix: mobile header clipping, Cmd+K copy/shortcut/ARIA bugs, semantic RSS HTML, 404… ([`e9e6e66`](https://github.com/Jumpsipidy/Jumpsipidy.online/commit/e9e6e6613d4b3506f4081739128752cce56a10fc))
-- `2026-12-06` — **[Jumpsipidy/Jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)** — fix(seo): differentiate EN and LT project detail page titles ([`59a25b7`](https://github.com/Jumpsipidy/Jumpsipidy.online/commit/59a25b7e9ff8c7906ba05589093b300965c04e18))
+- `2026-12-13` — **[Jumpsipidy/Jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)** — Unslop entire site: strip pastel boxes, pill soup, hero grid, and fake dashboard… ([`3b45cf5`](https://github.com/Jumpsipidy/Jumpsipidy.online/commit/3b45cf5b835d70abde514885e2f943e07588fcc5))
+- `2026-12-13` — **[Jumpsipidy/Jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)** — Redesign all 26 EN/LT pages in Tactile Gallery Deck with spring deck & sticky… ([`a820de2`](https://github.com/Jumpsipidy/Jumpsipidy.online/commit/a820de2ddf9a400d1080de1dea663bef238ff12e))
 - `2026-12-06` — **[Jumpsipidy/jumpsipidy-tools](https://github.com/Jumpsipidy/jumpsipidy-tools)** — docs: add jumpsipidy.online case study badge and backlinks ([`abfec26`](https://github.com/Jumpsipidy/jumpsipidy-tools/commit/abfec261ccbb392d5b9649cd4c31b100d466dc47))
 - `2026-12-06` — **[Jumpsipidy/future-echoes](https://github.com/Jumpsipidy/future-echoes)** — docs: add README with screenshot, stack overview, and jumpsipidy.online links ([`286b22c`](https://github.com/Jumpsipidy/future-echoes/commit/286b22c3b5bcc8b0b09293b45fec9efec241d759))
 - `2026-11-19` — **[Jumpsipidy/jumpsipidy-tools](https://github.com/Jumpsipidy/jumpsipidy-tools)** — v1.0.1: disk cleanup, driver checks, 240 apps, more tweaks and experimental ([`6b90105`](https://github.com/Jumpsipidy/jumpsipidy-tools/commit/6b90105717d768ee73c0619a043f3f188d8b977c))
@@ -143,12 +143,12 @@ I openly combine hands-on product architecture, database security, and debugging
 
 <!-- LANG_STATS:START -->
 ```text
-TypeScript     ███████████████░░░░░░░░░░░    56.3 %
-Go             █████░░░░░░░░░░░░░░░░░░░░░    21.1 %
-Astro          ████░░░░░░░░░░░░░░░░░░░░░░    16.2 %
-CSS            █░░░░░░░░░░░░░░░░░░░░░░░░░     4.6 %
+TypeScript     █████████████░░░░░░░░░░░░░    50.7 %
+Astro          ██████░░░░░░░░░░░░░░░░░░░░    24.0 %
+Go             █████░░░░░░░░░░░░░░░░░░░░░    19.0 %
+CSS            █░░░░░░░░░░░░░░░░░░░░░░░░░     4.7 %
 JavaScript     █░░░░░░░░░░░░░░░░░░░░░░░░░     0.5 %
-Python         █░░░░░░░░░░░░░░░░░░░░░░░░░     0.5 %
+Python         █░░░░░░░░░░░░░░░░░░░░░░░░░     0.4 %
 ```
 <!-- LANG_STATS:END -->
 
@@ -160,5 +160,5 @@ Python         █░░░░░░░░░░░░░░░░░░░░�
 - `2026-12-06` — **[Working openly with AI-assisted engineering](https://jumpsipidy.online/en/journal/working-openly-with-ai-tools/)**
 
 <p align="center">
-  <sub><!-- UPDATED:START -->Auto-refreshed daily via GitHub Actions · Last sync: 2026-12-12<!-- UPDATED:END --></sub>
+  <sub><!-- UPDATED:START -->Auto-refreshed daily via GitHub Actions · Last sync: 2026-12-13<!-- UPDATED:END --></sub>
 </p>
