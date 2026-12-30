@@ -132,23 +132,23 @@ I openly combine hands-on product architecture, database security, and debugging
 ### Recent Public Activity
 
 <!-- RECENT_ACTIVITY:START -->
-- `2026-12-13` — **[Jumpsipidy/Jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)** — Unslop entire site: strip pastel boxes, pill soup, hero grid, and fake dashboard… ([`3b45cf5`](https://github.com/Jumpsipidy/Jumpsipidy.online/commit/3b45cf5b835d70abde514885e2f943e07588fcc5))
-- `2026-12-13` — **[Jumpsipidy/Jumpsipidy.online](https://github.com/Jumpsipidy/Jumpsipidy.online)** — Redesign all 26 EN/LT pages in Tactile Gallery Deck with spring deck & sticky… ([`a820de2`](https://github.com/Jumpsipidy/Jumpsipidy.online/commit/a820de2ddf9a400d1080de1dea663bef238ff12e))
 - `2026-12-06` — **[Jumpsipidy/jumpsipidy-tools](https://github.com/Jumpsipidy/jumpsipidy-tools)** — docs: add jumpsipidy.online case study badge and backlinks ([`abfec26`](https://github.com/Jumpsipidy/jumpsipidy-tools/commit/abfec261ccbb392d5b9649cd4c31b100d466dc47))
 - `2026-12-06` — **[Jumpsipidy/future-echoes](https://github.com/Jumpsipidy/future-echoes)** — docs: add README with screenshot, stack overview, and jumpsipidy.online links ([`286b22c`](https://github.com/Jumpsipidy/future-echoes/commit/286b22c3b5bcc8b0b09293b45fec9efec241d759))
 - `2026-11-19` — **[Jumpsipidy/jumpsipidy-tools](https://github.com/Jumpsipidy/jumpsipidy-tools)** — v1.0.1: disk cleanup, driver checks, 240 apps, more tweaks and experimental ([`6b90105`](https://github.com/Jumpsipidy/jumpsipidy-tools/commit/6b90105717d768ee73c0619a043f3f188d8b977c))
+- `2026-07-01` — **[Jumpsipidy/future-echoes](https://github.com/Jumpsipidy/future-echoes)** — Lovable update ([`dfee385`](https://github.com/Jumpsipidy/future-echoes/commit/dfee385fa2afc0998d0fc055e130ae0ac74a8e43))
+- `2026-06-25` — **[Jumpsipidy/animation-thingy](https://github.com/Jumpsipidy/animation-thingy)** — Add default port and base path for local development ([`b7f4ee0`](https://github.com/Jumpsipidy/animation-thingy/commit/b7f4ee05bcb211b4d125a2e8acf75ed41b6ecc26))
 <!-- RECENT_ACTIVITY:END -->
 
 ### Language Distribution (Public Repos)
 
 <!-- LANG_STATS:START -->
 ```text
-TypeScript     █████████████░░░░░░░░░░░░░    50.7 %
-Astro          ██████░░░░░░░░░░░░░░░░░░░░    24.0 %
-Go             █████░░░░░░░░░░░░░░░░░░░░░    19.0 %
-CSS            █░░░░░░░░░░░░░░░░░░░░░░░░░     4.7 %
-JavaScript     █░░░░░░░░░░░░░░░░░░░░░░░░░     0.5 %
-Python         █░░░░░░░░░░░░░░░░░░░░░░░░░     0.4 %
+TypeScript     █████████████████░░░░░░░░░    63.6 %
+Go             ████████░░░░░░░░░░░░░░░░░░    29.4 %
+CSS            █░░░░░░░░░░░░░░░░░░░░░░░░░     4.6 %
+JavaScript     █░░░░░░░░░░░░░░░░░░░░░░░░░     0.7 %
+Python         █░░░░░░░░░░░░░░░░░░░░░░░░░     0.7 %
+HTML           █░░░░░░░░░░░░░░░░░░░░░░░░░     0.7 %
 ```
 <!-- LANG_STATS:END -->
 
@@ -160,5 +160,5 @@ Python         █░░░░░░░░░░░░░░░░░░░░�
 - `2026-12-06` — **[Working openly with AI-assisted engineering](https://jumpsipidy.online/en/journal/working-openly-with-ai-tools/)**
 
 <p align="center">
-  <sub><!-- UPDATED:START -->Auto-refreshed daily via GitHub Actions · Last sync: 2026-12-29<!-- UPDATED:END --></sub>
+  <sub><!-- UPDATED:START -->Auto-refreshed daily via GitHub Actions · Last sync: 2026-12-30<!-- UPDATED:END --></sub>
 </p>
